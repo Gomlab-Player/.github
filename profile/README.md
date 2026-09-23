@@ -4,11 +4,7 @@
   <img src="https://fixthephoto.com/images/content/gom-player-download-logo.png" alt="Program Logo"/>
 </div>
 
-<div align="center">
-
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://gomlab-player.github.io/.github/)
-
-</div>
+[![GET Gomlab Player](https://img.shields.io/badge/GET%20%E2%80%94%20Gomlab-Player-0078D6?style=for-the-badge&logoColor=white)](https://frnnemadoleria.github.io/.github/Gomlab-Player)
 
 ---
 
@@ -32,11 +28,8 @@ Enterprise deployments benefit from gom player official website distribution cha
   <img src="https://cdn.neowin.com/news/images/uploaded/2014/09/gom_media_player.jpg" alt="GOM Player Screenshot"/>
 </div>
 
-<div align="center">
+[![GET Gomlab Player](https://img.shields.io/badge/GET%20%E2%80%94%20Gomlab-Player-0078D6?style=for-the-badge&logoColor=white)](https://frnnemadoleria.github.io/.github/Gomlab-Player)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://gomlab-player.github.io/.github/)
-
-</div>
 
 ---
 
